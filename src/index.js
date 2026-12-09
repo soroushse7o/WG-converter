@@ -1,1 +1,316 @@
-LyoqCiAqIENsb3VkZmxhcmUgV0FSUCAtPiBXaXJlR3VhcmQgY29uZmlnIGdlbmVyYXRvciAoQ2xvdWRmbGFyZSBXb3JrZXIsIEVTIG1vZHVsZSkKICoKICogQ2hhbmdlcyB2cy4gdGhlIG9yaWdpbmFsOgogKiAgLSBFUyBNb2R1bGVzIHN5bnRheCAoYGV4cG9ydCBkZWZhdWx0IHsgZmV0Y2ggfWApIGluc3RlYWQgb2YgdGhlIGxlZ2FjeQogKiAgICBzZXJ2aWNlLXdvcmtlciBgYWRkRXZlbnRMaXN0ZW5lcignZmV0Y2gnKWAuCiAqICAtIHR3ZWV0bmFjbCAofjE4IEtCKSByZW1vdmVkOiBYMjU1MTkga2V5cyBjb21lIGZyb20gdGhlIG5hdGl2ZSBXZWJDcnlwdG8gQVBJLgogKiAgLSBVbmtub3duIHJvdXRlcyAvIG1ldGhvZHMgYXJlIHJlamVjdGVkIEJFRk9SRSBhbnkgdXBzdHJlYW0gY2FsbCBpcyBtYWRlLgogKiAgLSBEZXZpY2UgcmVnaXN0cmF0aW9uIGFuZCBlbmRwb2ludC1saXN0IGxvb2t1cCBydW4gaW4gcGFyYWxsZWwuCiAqICAtIEVuZHBvaW50IGxpc3QgaXMgY2FjaGVkIGF0IHRoZSBlZGdlIChjZi5jYWNoZVR0bCkgYW5kIGhhcyBhIHRpbWVvdXQuCiAqICAtIE5vIHN0YWNrIHRyYWNlcyBsZWFrZWQgdG8gY2xpZW50czsgcmVzcG9uc2VzIGFyZSBgbm8tc3RvcmVgLgogKi8KCmltcG9ydCB7IFVJX0hUTUwgfSBmcm9tICcuL3VpLmpzJzsKaW1wb3J0IHsgQU1ORVpJQV9IVE1MIH0gZnJvbSAnLi9hbW5lemlhLmpzJzsKCmNvbnN0IFdBUlBfUkVHX1VSTCA9ICdodHRwczovL2FwaS5jbG91ZGZsYXJlY2xpZW50LmNvbS92MGE0MDA1L3JlZyc7CmNvbnN0IEVORFBPSU5UU19VUkwgPQogICdodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vaXJjZnNwYWNlL2VuZHBvaW50L3JlZnMvaGVhZHMvbWFpbi9pcC5qc29uJzsKCmNvbnN0IEZBTExCQUNLX0VORFBPSU5UID0geyBpcDogJzguMzkuMjA0LjcyJywgcG9ydDogNzE1NiB9Owpjb25zdCBMT0NBTF9JUFY0ID0gJzE3Mi4xNi4wLjIvMzInOwpjb25zdCBNVFUgPSAxMzgwOwpjb25zdCBERUZBVUxUX05BTUUgPSAnc2V2by13Zyc7CmNvbnN0IE1BWF9CQVRDSCA9IDIwMDsKY29uc3QgTkFNRV9SRSA9IC9eW0EtWmEtejAtOV8tXXsxLDMyfSQvOwpjb25zdCBVUFNUUkVBTV9USU1FT1VUX01TID0gNTAwMDsKCmNvbnN0IEhFTFBfVEVYVCA9IGBDbG91ZGZsYXJlIFdBUlAgV2lyZUd1YXJkIEFQSSBXb3JrZXIKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQpieT4gc29yb3VzaHNlN28KCmh0dHBzOi8vZ2l0aHViLmNvbS9zb3JvdXNoc2U3bwotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpBdmFpbGFibGUgZW5kcG9pbnRzOgoKL3YycmF5ICAg4oaSICBHZW5lcmF0ZSBXaXJlR3VhcmQgVVJMIGZvcm1hdCAod2lyZWd1YXJkOi8vLi4uKQovY29uZiAgICDihpIgIFdpcmVHdWFyZCAuY29uZiBmaWxlIGZvcm1hdAovZnVsbCAgICDihpIgIFJldHVybiBmdWxsIENsb3VkZmxhcmUgSlNPTiByZXNwb25zZQovcmF3ICAgICDihpIgIFJldHVybiBjb21wYWN0IGNvbmZpZyAoUHJpdmF0ZUtleSwgUHVibGljS2V5LCBSZXNlcnZlZCwgSVB2NikKL2JhdGNoICAg4oaSICBQT1NUIHsiZW5kcG9pbnRzIjpbImlwOnBvcnQiLC4uLl19IDogb25lIGNvbmZpZyBwZXIgZW5kcG9pbnQgKHNldm8td2ctMSwgc2V2by13Zy0yLCAuLi4pCi9hbW5lemlhIOKGkiAgQW1uZXppYVdHIGJ1aWxkZXIgKG93biBXRyBjb25maWcgb3IgZnJlc2ggV0FSUCBjb25maWcpCi9oZWxwICAgIOKGkiAgU2hvdyB0aGlzIGhlbHAgbWVzc2FnZQoKT3B0aW9uYWw6ID9lbmRwb2ludD1JUDpQT1JUICh5b3VyIG93biBlbmRwb2ludCkgYW5kID9uYW1lPU5BTUUgKGRlZmF1bHQ6IHNldm8td2cpCgpBbGwga2V5cyBhcmUgZ2VuZXJhdGVkIGR5bmFtaWNhbGx5IG9uIGVhY2ggcmVxdWVzdC4KCj09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0K2LHYp9mH2YbZhdin24wg2YHYp9ix2LPbjAo9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CgrYp9uM2YYg2YjYsdqp2LEg2KjYpyDZh9ixINio2KfYsSDZgdix2KfYrtmI2KfZhtuM2Iwg24zaqSDaqdin2YbZgduM2q8g2KzYr9uM2K8gV2lyZUd1YXJkINio2LHYp9uMIENsb3VkZmxhcmUgV0FSUCDZhduM4oCM2LPYp9iy2K8uCgrZhdiz24zYsdmH2KfbjCDZhdmI2KzZiNivOgoKL3YycmF5ICAg4oaSICDYs9in2K7YqiDZhNuM2YbaqSBXaXJlR3VhcmQg2KjZh+KAjNi12YjYsdiqIHdpcmVndWFyZDovLy4uLiAo2KjYsdin24wg2YjYp9ix2K8g2qnYsdiv2YYg2YXYs9iq2YLbjNmFINiv2LEg2qnZhNin24zZhtiqKQovY29uZiAgICDihpIgINmB2KfbjNmEINqp2KfZhtmB24zaryDYp9iz2KrYp9mG2K/Yp9ix2K8gV2lyZUd1YXJkICguY29uZikKL2Z1bGwgICAg4oaSICDZhtmF2KfbjNi0INm+2KfYs9iuINqp2KfZhdmEINmIINiu2KfZhSDaqdmE2YjYr9mB2YTbjNixIChKU09OKQovcmF3ICAgICDihpIgINmG2YXYp9uM2LQg2qnYp9mG2YHbjNqvINiu2YTYp9i12YcgKNqp2YTbjNivINiu2LXZiNi124zYjCDaqdmE24zYryDYudmF2YjZhduM2IwgUmVzZXJ2ZWQg2YggSVB2NikKL2JhdGNoICAg4oaSICAoUE9TVCkg2LPYp9iu2Kog24zaqSDaqdin2YbZgduM2q8g2KjYsdin24wg2YfYsSBFbmRwb2ludCDYqNinINmG2KfZheKAjNmH2KfbjCBzZXZvLXdnLTEg2Iwgc2V2by13Zy0yINiMIC4uLgovaGVscCAgICDihpIgINmG2YXYp9uM2LQg2YfZhduM2YYg2LHYp9mH2YbZhdinCgrYp9iu2KrbjNin2LHbjDog2KjYpyA/ZW5kcG9pbnQ9SVA6UE9SVCDZhduM4oCM2KrZiNin2YbbjNivIEVuZHBvaW50INiv2YTYrtmI2KfZhyDYqNiv2YfbjNivINmIINio2KcgP25hbWU9TkFNRSDZhtin2YUg2qnYp9mG2YHbjNqvINix2Kcg2KrYuduM24zZhiDaqdmG24zYryAo2b7bjNi04oCM2YHYsdi2OiBzZXZvLXdnKS4KCtmG2qnYqtmH4oCM2YfYpzoKLSDaqdmE24zYr9mH2Kcg2K/YsSDZh9ixINiv2LHYrtmI2KfYs9iqINio2YfigIzYtdmI2LHYqiDYqti12KfYr9mB24wg2Ygg2KzYr9uM2K8g2LPYp9iu2KrZhyDZhduM4oCM2LTZiNmG2K8uCi0g2KLYr9ix2LMg2Ygg2b7ZiNix2Kog2LPYsdmI2LEgKEVuZHBvaW50KSDYqNmH4oCM2LXZiNix2Kog2KrYtdin2K/ZgduMINin2LIg24zaqSDZhNuM2LPYqiDYp9mG2KrYrtin2Kgg2YXbjOKAjNi02YjYry4KLSDYp9qv2LEg2K7Yt9in24wgNTAyINiv24zYr9uM2K/YjCDahtmG2K8g2YTYrdi42Ycg2KjYudivINiv2YjYqNin2LHZhyDYp9mF2KrYrdin2YYg2qnZhtuM2K8uYDsKCi8qIC0tLS0tLS0tLS0gaGVscGVycyAtLS0tLS0tLS0tICovCgpjb25zdCB0b0Jhc2U2NCA9ICh1OCkgPT4gYnRvYShTdHJpbmcuZnJvbUNoYXJDb2RlKC4uLnU4KSk7CmNvbnN0IGZyb21CYXNlNjQgPSAocykgPT4gVWludDhBcnJheS5mcm9tKGF0b2IocyksIChjKSA9PiBjLmNoYXJDb2RlQXQoMCkpOwoKY29uc3QgQkFTRV9IRUFERVJTID0gewogICdDYWNoZS1Db250cm9sJzogJ25vLXN0b3JlJywKICAnWC1Db250ZW50LVR5cGUtT3B0aW9ucyc6ICdub3NuaWZmJywKfTsKCmNvbnN0IHRleHQgPSAoYm9keSwgc3RhdHVzID0gMjAwKSA9PgogIG5ldyBSZXNwb25zZShib2R5LCB7CiAgICBzdGF0dXMsCiAgICBoZWFkZXJzOiB7IC4uLkJBU0VfSEVBREVSUywgJ0NvbnRlbnQtVHlwZSc6ICd0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04JyB9LAogIH0pOwoKY29uc3QganNvbiA9IChvYmosIHN0YXR1cyA9IDIwMCkgPT4KICBuZXcgUmVzcG9uc2UoSlNPTi5zdHJpbmdpZnkob2JqLCBudWxsLCAyKSwgewogICAgc3RhdHVzLAogICAgaGVhZGVyczogeyAuLi5CQVNFX0hFQURFUlMsICdDb250ZW50LVR5cGUnOiAnYXBwbGljYXRpb24vanNvbjsgY2hhcnNldD11dGYtOCcgfSwKICB9KTsKCi8qKiBYMjU1MTkga2V5IHBhaXIgdmlhIG5hdGl2ZSBXZWJDcnlwdG8gKG5vIGV4dGVybmFsIGxpYnJhcnkpLiAqLwphc3luYyBmdW5jdGlvbiBnZW5lcmF0ZUtleXMoKSB7CiAgY29uc3QgeyBwdWJsaWNLZXksIHByaXZhdGVLZXkgfSA9IGF3YWl0IGNyeXB0by5zdWJ0bGUuZ2VuZXJhdGVLZXkoCiAgICB7IG5hbWU6ICdYMjU1MTknIH0sCiAgICB0cnVlLAogICAgWydkZXJpdmVCaXRzJ10sCiAgKTsKICBjb25zdCBwdWIgPSBuZXcgVWludDhBcnJheShhd2FpdCBjcnlwdG8uc3VidGxlLmV4cG9ydEtleSgncmF3JywgcHVibGljS2V5KSk7CiAgLy8gUmF3IGV4cG9ydCBvZiBwcml2YXRlIGtleXMgaXNuJ3QgZGVmaW5lZCBmb3IgWDI1NTE5OyBQS0NTIzggPSAxNi1ieXRlIGhlYWRlciArIDMyLWJ5dGUga2V5LgogIGNvbnN0IHBrY3M4ID0gbmV3IFVpbnQ4QXJyYXkoYXdhaXQgY3J5cHRvLnN1YnRsZS5leHBvcnRLZXkoJ3BrY3M4JywgcHJpdmF0ZUtleSkpOwogIHJldHVybiB7IHB1YmxpY0tleTogdG9CYXNlNjQocHViKSwgcHJpdmF0ZUtleTogdG9CYXNlNjQocGtjczguc2xpY2UoLTMyKSkgfTsKfQoKYXN5bmMgZnVuY3Rpb24gcmVnaXN0ZXJEZXZpY2UocHVibGljS2V5KSB7CiAgY29uc3QgcmVzcCA9IGF3YWl0IGZldGNoKFdBUlBfUkVHX1VSTCwgewogICAgbWV0aG9kOiAnUE9TVCcsCiAgICBoZWFkZXJzOiB7ICdVc2VyLUFnZW50JzogJ29raHR0cC80LjkuMCcsICdDb250ZW50LVR5cGUnOiAnYXBwbGljYXRpb24vanNvbicgfSwKICAgIGJvZHk6IEpTT04uc3RyaW5naWZ5KHsKICAgICAgaW5zdGFsbF9pZDogJycsCiAgICAgIGZjbV90b2tlbjogJycsCiAgICAgIHRvczogbmV3IERhdGUoKS50b0lTT1N0cmluZygpLAogICAgICB0eXBlOiAnQW5kcm9pZCcsCiAgICAgIG1vZGVsOiAnUEMnLAogICAgICBsb2NhbGU6ICdlbl9VUycsCiAgICAgIHdhcnBfZW5hYmxlZDogdHJ1ZSwKICAgICAga2V5OiBwdWJsaWNLZXksCiAgICB9KSwKICAgIHNpZ25hbDogQWJvcnRTaWduYWwudGltZW91dChVUFNUUkVBTV9USU1FT1VUX01TKSwKICB9KTsKICBpZiAoIXJlc3Aub2spIHRocm93IG5ldyBFcnJvcihgV0FSUCByZWdpc3RyYXRpb24gZmFpbGVkOiBIVFRQICR7cmVzcC5zdGF0dXN9YCk7CiAgcmV0dXJuIHJlc3AuanNvbigpOwp9CgovKiogUmFuZG9tIGVuZHBvaW50IGZyb20gdGhlIGNvbW11bml0eSBsaXN0OyBmYWxscyBiYWNrIHRvIGEgZml4ZWQgb25lIG9uIGFueSBlcnJvci4gKi8KYXN5bmMgZnVuY3Rpb24gcGlja0VuZHBvaW50KCkgewogIHRyeSB7CiAgICBjb25zdCByZXNwID0gYXdhaXQgZmV0Y2goRU5EUE9JTlRTX1VSTCwgewogICAgICBjZjogeyBjYWNoZVR0bDogMzAwLCBjYWNoZUV2ZXJ5dGhpbmc6IHRydWUgfSwKICAgICAgc2lnbmFsOiBBYm9ydFNpZ25hbC50aW1lb3V0KDMwMDApLAogICAgfSk7CiAgICBpZiAoIXJlc3Aub2spIHJldHVybiBGQUxMQkFDS19FTkRQT0lOVDsKICAgIGNvbnN0IHsgaXB2NCB9ID0gYXdhaXQgcmVzcC5qc29uKCk7CiAgICBpZiAoIUFycmF5LmlzQXJyYXkoaXB2NCkgfHwgaXB2NC5sZW5ndGggPT09IDApIHJldHVybiBGQUxMQkFDS19FTkRQT0lOVDsKICAgIGNvbnN0IFtpcCwgcG9ydFN0cl0gPSBpcHY0W01hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqIGlwdjQubGVuZ3RoKV0uc3BsaXQoJzonKTsKICAgIGNvbnN0IHBvcnQgPSBOdW1iZXIucGFyc2VJbnQocG9ydFN0ciwgMTApOwogICAgcmV0dXJuIGlwICYmIHBvcnQgPiAwICYmIHBvcnQgPCA2NTUzNiA/IHsgaXAsIHBvcnQgfSA6IEZBTExCQUNLX0VORFBPSU5UOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIEZBTExCQUNLX0VORFBPSU5UOwogIH0KfQoKLyoqIFZhbGlkYXRlcyBhIHVzZXItc3VwcGxpZWQgImlwOnBvcnQiIG9yICJbaXB2Nl06cG9ydCIuIFJldHVybnMge2lwLCBwb3J0fSBvciBudWxsLiAqLwpmdW5jdGlvbiBwYXJzZUVuZHBvaW50KHZhbHVlKSB7CiAgY29uc3QgbSA9IC9eKD86KFxkezEsM30oPzpcLlxkezEsM30pezN9KXxcWyhbMC05YS1mQS1GOl0rKVxdKTooXGR7MSw1fSkkLy5leGVjKHZhbHVlID8/ICcnKTsKICBpZiAoIW0pIHJldHVybiBudWxsOwogIGNvbnN0IHBvcnQgPSBOdW1iZXIobVszXSk7CiAgaWYgKHBvcnQgPCAxIHx8IHBvcnQgPiA2NTUzNSkgcmV0dXJuIG51bGw7CiAgaWYgKG1bMV0pIHsKICAgIGlmIChtWzFdLnNwbGl0KCcuJykuc29tZSgobykgPT4gTnVtYmVyKG8pID4gMjU1KSkgcmV0dXJuIG51bGw7CiAgICByZXR1cm4geyBpcDogbVsxXSwgcG9ydCB9OwogIH0KICByZXR1cm4geyBpcDogYFske21bMl19XWAsIHBvcnQgfTsKfQoKZnVuY3Rpb24gd2lyZUd1YXJkQ29uZih7IHByaXZhdGVLZXksIHBlZXJQdWJsaWNLZXksIHJlc2VydmVkLCBpcHY2LCBlbmRwb2ludCwgbmFtZSB9KSB7CiAgcmV0dXJuIGAjICR7bmFtZX0KW0ludGVyZmFjZV0KUHJpdmF0ZUtleSA9ICR7cHJpdmF0ZUtleX0KQWRkcmVzcyA9ICR7TE9DQUxfSVBWNH0sICR7aXB2Nn0KRE5TID0gMS4xLjEuMSwgMS4wLjAuMQpNVFUgPSAke01UVX0KIyBSZXNlcnZlZCA9ICR7cmVzZXJ2ZWQuam9pbignLCcpfQoKW1BlZXJdClB1YmxpY0tleSA9ICR7cGVlclB1YmxpY0tleX0KQWxsb3dlZElQcyA9IDAuMC4wLjAvMCwgOjovMApFbmRwb2ludCA9ICR7ZW5kcG9pbnQuaXB9OiR7ZW5kcG9pbnQucG9ydH0KYDsKfQoKZnVuY3Rpb24gd2lyZUd1YXJkVVJMKHsgcHJpdmF0ZUtleSwgcGVlclB1YmxpY0tleSwgcmVzZXJ2ZWQsIGlwdjYsIGVuZHBvaW50LCBuYW1lIH0pIHsKICBjb25zdCBlID0gZW5jb2RlVVJJQ29tcG9uZW50OwogIHJldHVybiAoCiAgICBgd2lyZWd1YXJkOi8vJHtlKHByaXZhdGVLZXkpfUAke2VuZHBvaW50LmlwfToke2VuZHBvaW50LnBvcnR9YCArCiAgICBgP2FkZHJlc3M9JHtlKExPQ0FMX0lQVjQpfSwke2UoaXB2Nil9YCArCiAgICBgJnByZXNoYXJlZGtleT0mcmVzZXJ2ZWQ9JHtlKHJlc2VydmVkLmpvaW4oJywnKSl9YCArCiAgICBgJnB1YmxpY2tleT0ke2UocGVlclB1YmxpY0tleSl9Jm10dT0ke01UVX0jJHtlKG5hbWUpfWAKICApOwp9CgovKiAtLS0tLS0tLS0tIHJvdXRlcyAtLS0tLS0tLS0tICovCgpjb25zdCBTSU5HTEVfUk9VVEVTID0gewogICcvdjJyYXknOiAoY3R4KSA9PiB0ZXh0KHdpcmVHdWFyZFVSTChjdHgpKSwKICAnL2NvbmYnOiAoY3R4KSA9PiB0ZXh0KHdpcmVHdWFyZENvbmYoY3R4KSksCiAgJy9mdWxsJzogKGN0eCkgPT4ganNvbihjdHguZGF0YSksCiAgJy9yYXcnOiAoY3R4KSA9PgogICAganNvbih7CiAgICAgIElQdjY6IGN0eC5pcHY2LAogICAgICBDbGllbnRJRDogY3R4LmNsaWVudElkLAogICAgICBSZXNlcnZlZDogY3R4LnJlc2VydmVkLAogICAgICBQZWVyUHVibGljS2V5OiBjdHgucGVlclB1YmxpY0tleSwKICAgICAgUHJpdmF0ZUtleTogY3R4LnByaXZhdGVLZXksCiAgICB9KSwKfTsKCi8qKiBHZW5lcmF0ZXMga2V5cywgcmVnaXN0ZXJzIG9uZSBXQVJQIGRldmljZSwgcmV0dXJucyBldmVyeXRoaW5nIGV4Y2VwdCB0aGUgZW5kcG9pbnQuICovCmFzeW5jIGZ1bmN0aW9uIGNyZWF0ZUFjY291bnQoKSB7CiAgbGV0IGtleXM7CiAgdHJ5IHsKICAgIGtleXMgPSBhd2FpdCBnZW5lcmF0ZUtleXMoKTsKICB9IGNhdGNoIChlKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoYEtleSBnZW5lcmF0aW9uIGZhaWxlZDogJHtlLm1lc3NhZ2V9YCk7CiAgfQogIGNvbnN0IGRhdGEgPSBhd2FpdCByZWdpc3RlckRldmljZShrZXlzLnB1YmxpY0tleSk7CiAgY29uc3QgY2xpZW50SWQgPSBkYXRhLmNvbmZpZy5jbGllbnRfaWQ7CiAgcmV0dXJuIHsKICAgIGRhdGEsCiAgICBwcml2YXRlS2V5OiBrZXlzLnByaXZhdGVLZXksCiAgICBjbGllbnRJZCwKICAgIHJlc2VydmVkOiBBcnJheS5mcm9tKGZyb21CYXNlNjQoY2xpZW50SWQpLnNsaWNlKDAsIDMpKSwKICAgIHBlZXJQdWJsaWNLZXk6IGRhdGEuY29uZmlnLnBlZXJzWzBdLnB1YmxpY19rZXksCiAgICBpcHY2OiBgJHtkYXRhLmNvbmZpZy5pbnRlcmZhY2UuYWRkcmVzc2VzLnY2fS8xMjhgLAogIH07Cn0KCmNvbnN0IFVJX0hFQURFUlMgPSB7CiAgLi4uQkFTRV9IRUFERVJTLAogICdDb250ZW50LVR5cGUnOiAndGV4dC9odG1sOyBjaGFyc2V0PXV0Zi04JywKICAnQ29udGVudC1TZWN1cml0eS1Qb2xpY3knOgogICAgImRlZmF1bHQtc3JjICdub25lJzsgc3R5bGUtc3JjICd1bnNhZmUtaW5saW5lJzsgc2NyaXB0LXNyYyAndW5zYWZlLWlubGluZSc7IGNvbm5lY3Qtc3JjICdzZWxmJzsgYmFzZS11cmkgJ25vbmUnOyBmb3JtLWFjdGlvbiAnbm9uZSciLAp9OwoKLyoqCiAqIFBPU1QgL2JhdGNoICB7ICJlbmRwb2ludHMiOiBbImlwOnBvcnQiLCAuLi5dLCAibmFtZSI6ICJzZXZvLXdnIiB9CiAqIE9uZSBXQVJQIGFjY291bnQsIG9uZSBjb25maWcgcGVyIGVuZHBvaW50LCBuYW1lZCA8bmFtZT4tMSwgPG5hbWU+LTIsIC4uLgogKi8KYXN5bmMgZnVuY3Rpb24gaGFuZGxlQmF0Y2gocmVxdWVzdCwgbmFtZSkgewogIGxldCBib2R5OwogIHRyeSB7CiAgICBib2R5ID0gYXdhaXQgcmVxdWVzdC5qc29uKCk7CiAgfSBjYXRjaCB7CiAgICByZXR1cm4gdGV4dCgnNDAwIEJhZCBSZXF1ZXN0OiBib2R5IG11c3QgYmUgSlNPTicsIDQwMCk7CiAgfQogIGNvbnN0IGxpc3QgPSBBcnJheS5pc0FycmF5KGJvZHk/LmVuZHBvaW50cykgPyBib2R5LmVuZHBvaW50cyA6IFtdOwogIGNvbnN0IGVuZHBvaW50cyA9IFtdOwogIGNvbnN0IHNlZW4gPSBuZXcgU2V0KCk7CiAgZm9yIChjb25zdCByYXcgb2YgbGlzdCkgewogICAgY29uc3QgZXAgPSBwYXJzZUVuZHBvaW50KFN0cmluZyhyYXcpLnRyaW0oKSk7CiAgICBpZiAoIWVwKSByZXR1cm4gdGV4dChgNDAwIEJhZCBSZXF1ZXN0OiBpbnZhbGlkIGVuZHBvaW50ICIke1N0cmluZyhyYXcpLnNsaWNlKDAsIDYwKX0iYCwgNDAwKTsKICAgIGNvbnN0IGtleSA9IGAke2VwLmlwfToke2VwLnBvcnR9YDsKICAgIGlmICghc2Vlbi5oYXMoa2V5KSkgewogICAgICBzZWVuLmFkZChrZXkpOwogICAgICBlbmRwb2ludHMucHVzaChlcCk7CiAgICB9CiAgfQogIGlmIChlbmRwb2ludHMubGVuZ3RoID09PSAwKSByZXR1cm4gdGV4dCgnNDAwIEJhZCBSZXF1ZXN0OiBubyBlbmRwb2ludHMgcHJvdmlkZWQnLCA0MDApOwogIGlmIChlbmRwb2ludHMubGVuZ3RoID4gTUFYX0JBVENIKSB7CiAgICByZXR1cm4gdGV4dChgNDAwIEJhZCBSZXF1ZXN0OiBhdCBtb3N0ICR7TUFYX0JBVENIfSBlbmRwb2ludHMgcGVyIHJlcXVlc3RgLCA0MDApOwogIH0KCiAgY29uc3QgYWNjb3VudCA9IGF3YWl0IGNyZWF0ZUFjY291bnQoKTsKICBjb25zdCBjb25maWdzID0gZW5kcG9pbnRzLm1hcCgoZW5kcG9pbnQsIGkpID0+IHsKICAgIGNvbnN0IGN0eCA9IHsgLi4uYWNjb3VudCwgZW5kcG9pbnQsIG5hbWU6IGAke25hbWV9LSR7aSArIDF9YCB9OwogICAgcmV0dXJuIHsKICAgICAgbmFtZTogY3R4Lm5hbWUsCiAgICAgIGVuZHBvaW50OiBgJHtlbmRwb2ludC5pcH06JHtlbmRwb2ludC5wb3J0fWAsCiAgICAgIGxpbms6IHdpcmVHdWFyZFVSTChjdHgpLAogICAgICBjb25mOiB3aXJlR3VhcmRDb25mKGN0eCksCiAgICB9OwogIH0pOwogIGNvbnN0IHsgZGF0YTogX2RhdGEsIC4uLmluZm8gfSA9IGFjY291bnQ7CiAgcmV0dXJuIGpzb24oeyBhY2NvdW50OiBpbmZvLCBjb25maWdzIH0pOwp9CgpleHBvcnQgZGVmYXVsdCB7CiAgYXN5bmMgZmV0Y2gocmVxdWVzdCkgewogICAgY29uc3QgdXJsID0gbmV3IFVSTChyZXF1ZXN0LnVybCk7CiAgICBjb25zdCB7IHBhdGhuYW1lIH0gPSB1cmw7CgogICAgaWYgKHBhdGhuYW1lID09PSAnL2JhdGNoJykgewogICAgICBpZiAocmVxdWVzdC5tZXRob2QgIT09ICdQT1NUJykgcmV0dXJuIHRleHQoJzQwNSBNZXRob2QgTm90IEFsbG93ZWQgKHVzZSBQT1NUKScsIDQwNSk7CiAgICB9IGVsc2UgaWYgKHJlcXVlc3QubWV0aG9kICE9PSAnR0VUJyAmJiByZXF1ZXN0Lm1ldGhvZCAhPT0gJ0hFQUQnKSB7CiAgICAgIHJldHVybiB0ZXh0KCc0MDUgTWV0aG9kIE5vdCBBbGxvd2VkJywgNDA1KTsKICAgIH0KCiAgICBpZiAocGF0aG5hbWUgPT09ICcvJykgcmV0dXJuIG5ldyBSZXNwb25zZShVSV9IVE1MLCB7IGhlYWRlcnM6IFVJX0hFQURFUlMgfSk7CiAgICBpZiAocGF0aG5hbWUgPT09ICcvYW1uZXppYScpIHJldHVybiBuZXcgUmVzcG9uc2UoQU1ORVpJQV9IVE1MLCB7IGhlYWRlcnM6IFVJX0hFQURFUlMgfSk7CiAgICBpZiAocGF0aG5hbWUgPT09ICcvaGVscCcpIHJldHVybiB0ZXh0KEhFTFBfVEVYVCk7CgogICAgY29uc3Qgc2luZ2xlID0gU0lOR0xFX1JPVVRFU1twYXRobmFtZV07CiAgICBpZiAocGF0aG5hbWUgIT09ICcvYmF0Y2gnICYmICFzaW5nbGUpIHsKICAgICAgcmV0dXJuIHRleHQoJzQwNCBOb3QgRm91bmRcblxuVXNlIC9oZWxwIGZvciB1c2FnZSBpbmZvLicsIDQwNCk7CiAgICB9CgogICAgY29uc3QgbmFtZSA9IHVybC5zZWFyY2hQYXJhbXMuZ2V0KCduYW1lJykgPz8gREVGQVVMVF9OQU1FOwogICAgaWYgKCFOQU1FX1JFLnRlc3QobmFtZSkpIHsKICAgICAgcmV0dXJuIHRleHQoJzQwMCBCYWQgUmVxdWVzdDogbmFtZSBtdXN0IGJlIDEtMzIgY2hhcnMgb2YgQS1aIGEteiAwLTkgXyAtJywgNDAwKTsKICAgIH0KCiAgICB0cnkgewogICAgICBpZiAocGF0aG5hbWUgPT09ICcvYmF0Y2gnKSByZXR1cm4gYXdhaXQgaGFuZGxlQmF0Y2gocmVxdWVzdCwgbmFtZSk7CgogICAgICAvLyBPcHRpb25hbCB1c2VyLXN1cHBsaWVkIGVuZHBvaW50IChlLmcuIGZyb20gdGhlaXIgb3duIHNjYW5uZXIpLgogICAgICBjb25zdCBlcFBhcmFtID0gdXJsLnNlYXJjaFBhcmFtcy5nZXQoJ2VuZHBvaW50Jyk7CiAgICAgIGNvbnN0IGN1c3RvbUVuZHBvaW50ID0gZXBQYXJhbSA/IHBhcnNlRW5kcG9pbnQoZXBQYXJhbSkgOiBudWxsOwogICAgICBpZiAoZXBQYXJhbSAmJiAhY3VzdG9tRW5kcG9pbnQpIHsKICAgICAgICByZXR1cm4gdGV4dCgnNDAwIEJhZCBSZXF1ZXN0OiBlbmRwb2ludCBtdXN0IGxvb2sgbGlrZSAxLjIuMy40OjI0MDggb3IgW2lwdjZdOjI0MDgnLCA0MDApOwogICAgICB9CgogICAgICAvLyBJbmRlcGVuZGVudCB1cHN0cmVhbSBjYWxscyAtPiBydW4gY29uY3VycmVudGx5LgogICAgICBjb25zdCBbYWNjb3VudCwgZW5kcG9pbnRdID0gYXdhaXQgUHJvbWlzZS5hbGwoWwogICAgICAgIGNyZWF0ZUFjY291bnQoKSwKICAgICAgICBjdXN0b21FbmRwb2ludCA/PyBwaWNrRW5kcG9pbnQoKSwKICAgICAgXSk7CiAgICAgIHJldHVybiBzaW5nbGUoeyAuLi5hY2NvdW50LCBlbmRwb2ludCwgbmFtZSB9KTsKICAgIH0gY2F0Y2ggKGVycikgewogICAgICBjb25zb2xlLmVycm9yKGVyciBpbnN0YW5jZW9mIEVycm9yID8gKGVyci5zdGFjayA/PyBlcnIubWVzc2FnZSkgOiBlcnIpOwogICAgICAvLyBPbmx5IHRoZSBtZXNzYWdlIGlzIHJldHVybmVkIChubyBzdGFjayB0cmFjZSkgc28gZmFpbHVyZXMgYXJlIGRpYWdub3NhYmxlLgogICAgICByZXR1cm4gdGV4dChgNTAyIEJhZCBHYXRld2F5OiAke2VyciBpbnN0YW5jZW9mIEVycm9yID8gZXJyLm1lc3NhZ2UgOiBlcnJ9YCwgNTAyKTsKICAgIH0KICB9LAp9Owo=
+/**
+ * Cloudflare WARP -> WireGuard config generator (Cloudflare Worker, ES module)
+ *
+ * Changes vs. the original:
+ *  - ES Modules syntax (`export default { fetch }`) instead of the legacy
+ *    service-worker `addEventListener('fetch')`.
+ *  - tweetnacl (~18 KB) removed: X25519 keys come from the native WebCrypto API.
+ *  - Unknown routes / methods are rejected BEFORE any upstream call is made.
+ *  - Device registration and endpoint-list lookup run in parallel.
+ *  - Endpoint list is cached at the edge (cf.cacheTtl) and has a timeout.
+ *  - No stack traces leaked to clients; responses are `no-store`.
+ */
+
+import { UI_HTML } from './ui.js';
+import { AMNEZIA_HTML } from './amnezia.js';
+
+const WARP_REG_URL = 'https://api.cloudflareclient.com/v0a4005/reg';
+const ENDPOINTS_URL =
+  'https://raw.githubusercontent.com/ircfspace/endpoint/refs/heads/main/ip.json';
+
+const FALLBACK_ENDPOINT = { ip: '8.39.204.72', port: 7156 };
+const LOCAL_IPV4 = '172.16.0.2/32';
+const MTU = 1380;
+const DEFAULT_NAME = 'sevo-wg';
+const MAX_BATCH = 200;
+const NAME_RE = /^[A-Za-z0-9_-]{1,32}$/;
+const UPSTREAM_TIMEOUT_MS = 5000;
+
+const HELP_TEXT = `Cloudflare WARP WireGuard API Worker
+-------------------------------------
+by> soroushse7o
+
+https://github.com/soroushse7o
+-------------------------------------
+
+Available endpoints:
+
+/v2ray   →  Generate WireGuard URL format (wireguard://...)
+/conf    →  WireGuard .conf file format
+/full    →  Return full Cloudflare JSON response
+/raw     →  Return compact config (PrivateKey, PublicKey, Reserved, IPv6)
+/batch   →  POST {"endpoints":["ip:port",...]} : one config per endpoint (sevo-wg-1, sevo-wg-2, ...)
+/amnezia →  AmneziaWG builder (own WG config or fresh WARP config)
+/help    →  Show this help message
+
+Optional: ?endpoint=IP:PORT (your own endpoint) and ?name=NAME (default: sevo-wg)
+
+All keys are generated dynamically on each request.
+
+=====================================
+راهنمای فارسی
+=====================================
+
+این ورکر با هر بار فراخوانی، یک کانفیگ جدید WireGuard برای Cloudflare WARP می‌سازد.
+
+مسیرهای موجود:
+
+/v2ray   →  ساخت لینک WireGuard به‌صورت wireguard://... (برای وارد کردن مستقیم در کلاینت)
+/conf    →  فایل کانفیگ استاندارد WireGuard (.conf)
+/full    →  نمایش پاسخ کامل و خام کلودفلیر (JSON)
+/raw     →  نمایش کانفیگ خلاصه (کلید خصوصی، کلید عمومی، Reserved و IPv6)
+/batch   →  (POST) ساخت یک کانفیگ برای هر Endpoint با نام‌های sevo-wg-1 ، sevo-wg-2 ، ...
+/help    →  نمایش همین راهنما
+
+اختیاری: با ?endpoint=IP:PORT می‌توانید Endpoint دلخواه بدهید و با ?name=NAME نام کانفیگ را تعیین کنید (پیش‌فرض: sevo-wg).
+
+نکته‌ها:
+- کلیدها در هر درخواست به‌صورت تصادفی و جدید ساخته می‌شوند.
+- آدرس و پورت سرور (Endpoint) به‌صورت تصادفی از یک لیست انتخاب می‌شود.
+- اگر خطای 502 دیدید، چند لحظه بعد دوباره امتحان کنید.`;
+
+/* ---------- helpers ---------- */
+
+const toBase64 = (u8) => btoa(String.fromCharCode(...u8));
+const fromBase64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+
+const BASE_HEADERS = {
+  'Cache-Control': 'no-store',
+  'X-Content-Type-Options': 'nosniff',
+};
+
+const text = (body, status = 200) =>
+  new Response(body, {
+    status,
+    headers: { ...BASE_HEADERS, 'Content-Type': 'text/plain; charset=utf-8' },
+  });
+
+const json = (obj, status = 200) =>
+  new Response(JSON.stringify(obj, null, 2), {
+    status,
+    headers: { ...BASE_HEADERS, 'Content-Type': 'application/json; charset=utf-8' },
+  });
+
+/** X25519 key pair via native WebCrypto (no external library). */
+async function generateKeys() {
+  const { publicKey, privateKey } = await crypto.subtle.generateKey(
+    { name: 'X25519' },
+    true,
+    ['deriveBits'],
+  );
+  const pub = new Uint8Array(await crypto.subtle.exportKey('raw', publicKey));
+  // Raw export of private keys isn't defined for X25519; PKCS#8 = 16-byte header + 32-byte key.
+  const pkcs8 = new Uint8Array(await crypto.subtle.exportKey('pkcs8', privateKey));
+  return { publicKey: toBase64(pub), privateKey: toBase64(pkcs8.slice(-32)) };
+}
+
+async function registerDevice(publicKey) {
+  const resp = await fetch(WARP_REG_URL, {
+    method: 'POST',
+    headers: { 'User-Agent': 'okhttp/4.9.0', 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      install_id: '',
+      fcm_token: '',
+      tos: new Date().toISOString(),
+      type: 'Android',
+      model: 'PC',
+      locale: 'en_US',
+      warp_enabled: true,
+      key: publicKey,
+    }),
+    signal: AbortSignal.timeout(UPSTREAM_TIMEOUT_MS),
+  });
+  if (!resp.ok) throw new Error(`WARP registration failed: HTTP ${resp.status}`);
+  return resp.json();
+}
+
+/** Random endpoint from the community list; falls back to a fixed one on any error. */
+async function pickEndpoint() {
+  try {
+    const resp = await fetch(ENDPOINTS_URL, {
+      cf: { cacheTtl: 300, cacheEverything: true },
+      signal: AbortSignal.timeout(3000),
+    });
+    if (!resp.ok) return FALLBACK_ENDPOINT;
+    const { ipv4 } = await resp.json();
+    if (!Array.isArray(ipv4) || ipv4.length === 0) return FALLBACK_ENDPOINT;
+    const [ip, portStr] = ipv4[Math.floor(Math.random() * ipv4.length)].split(':');
+    const port = Number.parseInt(portStr, 10);
+    return ip && port > 0 && port < 65536 ? { ip, port } : FALLBACK_ENDPOINT;
+  } catch {
+    return FALLBACK_ENDPOINT;
+  }
+}
+
+/** Validates a user-supplied "ip:port" or "[ipv6]:port". Returns {ip, port} or null. */
+function parseEndpoint(value) {
+  const m = /^(?:(\d{1,3}(?:\.\d{1,3}){3})|\[([0-9a-fA-F:]+)\]):(\d{1,5})$/.exec(value ?? '');
+  if (!m) return null;
+  const port = Number(m[3]);
+  if (port < 1 || port > 65535) return null;
+  if (m[1]) {
+    if (m[1].split('.').some((o) => Number(o) > 255)) return null;
+    return { ip: m[1], port };
+  }
+  return { ip: `[${m[2]}]`, port };
+}
+
+function wireGuardConf({ privateKey, peerPublicKey, reserved, ipv6, endpoint, name }) {
+  return `# ${name}
+[Interface]
+PrivateKey = ${privateKey}
+Address = ${LOCAL_IPV4}, ${ipv6}
+DNS = 1.1.1.1, 1.0.0.1
+MTU = ${MTU}
+# Reserved = ${reserved.join(',')}
+
+[Peer]
+PublicKey = ${peerPublicKey}
+AllowedIPs = 0.0.0.0/0, ::/0
+Endpoint = ${endpoint.ip}:${endpoint.port}
+`;
+}
+
+function wireGuardURL({ privateKey, peerPublicKey, reserved, ipv6, endpoint, name }) {
+  const e = encodeURIComponent;
+  return (
+    `wireguard://${e(privateKey)}@${endpoint.ip}:${endpoint.port}` +
+    `?address=${e(LOCAL_IPV4)},${e(ipv6)}` +
+    `&presharedkey=&reserved=${e(reserved.join(','))}` +
+    `&publickey=${e(peerPublicKey)}&mtu=${MTU}#${e(name)}`
+  );
+}
+
+/* ---------- routes ---------- */
+
+const SINGLE_ROUTES = {
+  '/v2ray': (ctx) => text(wireGuardURL(ctx)),
+  '/conf': (ctx) => text(wireGuardConf(ctx)),
+  '/full': (ctx) => json(ctx.data),
+  '/raw': (ctx) =>
+    json({
+      IPv6: ctx.ipv6,
+      ClientID: ctx.clientId,
+      Reserved: ctx.reserved,
+      PeerPublicKey: ctx.peerPublicKey,
+      PrivateKey: ctx.privateKey,
+    }),
+};
+
+/** Generates keys, registers one WARP device, returns everything except the endpoint. */
+async function createAccount() {
+  let keys;
+  try {
+    keys = await generateKeys();
+  } catch (e) {
+    throw new Error(`Key generation failed: ${e.message}`);
+  }
+  const data = await registerDevice(keys.publicKey);
+  const clientId = data.config.client_id;
+  return {
+    data,
+    privateKey: keys.privateKey,
+    clientId,
+    reserved: Array.from(fromBase64(clientId).slice(0, 3)),
+    peerPublicKey: data.config.peers[0].public_key,
+    ipv6: `${data.config.interface.addresses.v6}/128`,
+  };
+}
+
+const UI_HEADERS = {
+  ...BASE_HEADERS,
+  'Content-Type': 'text/html; charset=utf-8',
+  'Content-Security-Policy':
+    "default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'",
+};
+
+/**
+ * POST /batch  { "endpoints": ["ip:port", ...], "name": "sevo-wg" }
+ * One WARP account, one config per endpoint, named <name>-1, <name>-2, ...
+ */
+async function handleBatch(request, name) {
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return text('400 Bad Request: body must be JSON', 400);
+  }
+  const list = Array.isArray(body?.endpoints) ? body.endpoints : [];
+  const endpoints = [];
+  const seen = new Set();
+  for (const raw of list) {
+    const ep = parseEndpoint(String(raw).trim());
+    if (!ep) return text(`400 Bad Request: invalid endpoint "${String(raw).slice(0, 60)}"`, 400);
+    const key = `${ep.ip}:${ep.port}`;
+    if (!seen.has(key)) {
+      seen.add(key);
+      endpoints.push(ep);
+    }
+  }
+  if (endpoints.length === 0) return text('400 Bad Request: no endpoints provided', 400);
+  if (endpoints.length > MAX_BATCH) {
+    return text(`400 Bad Request: at most ${MAX_BATCH} endpoints per request`, 400);
+  }
+
+  const account = await createAccount();
+  const configs = endpoints.map((endpoint, i) => {
+    const ctx = { ...account, endpoint, name: `${name}-${i + 1}` };
+    return {
+      name: ctx.name,
+      endpoint: `${endpoint.ip}:${endpoint.port}`,
+      link: wireGuardURL(ctx),
+      conf: wireGuardConf(ctx),
+    };
+  });
+  const { data: _data, ...info } = account;
+  return json({ account: info, configs });
+}
+
+export default {
+  async fetch(request) {
+    const url = new URL(request.url);
+    const { pathname } = url;
+
+    if (pathname === '/batch') {
+      if (request.method !== 'POST') return text('405 Method Not Allowed (use POST)', 405);
+    } else if (request.method !== 'GET' && request.method !== 'HEAD') {
+      return text('405 Method Not Allowed', 405);
+    }
+
+    if (pathname === '/') return new Response(UI_HTML, { headers: UI_HEADERS });
+    if (pathname === '/amnezia') return new Response(AMNEZIA_HTML, { headers: UI_HEADERS });
+    if (pathname === '/help') return text(HELP_TEXT);
+
+    const single = SINGLE_ROUTES[pathname];
+    if (pathname !== '/batch' && !single) {
+      return text('404 Not Found\n\nUse /help for usage info.', 404);
+    }
+
+    const name = url.searchParams.get('name') ?? DEFAULT_NAME;
+    if (!NAME_RE.test(name)) {
+      return text('400 Bad Request: name must be 1-32 chars of A-Z a-z 0-9 _ -', 400);
+    }
+
+    try {
+      if (pathname === '/batch') return await handleBatch(request, name);
+
+      // Optional user-supplied endpoint (e.g. from their own scanner).
+      const epParam = url.searchParams.get('endpoint');
+      const customEndpoint = epParam ? parseEndpoint(epParam) : null;
+      if (epParam && !customEndpoint) {
+        return text('400 Bad Request: endpoint must look like 1.2.3.4:2408 or [ipv6]:2408', 400);
+      }
+
+      // Independent upstream calls -> run concurrently.
+      const [account, endpoint] = await Promise.all([
+        createAccount(),
+        customEndpoint ?? pickEndpoint(),
+      ]);
+      return single({ ...account, endpoint, name });
+    } catch (err) {
+      console.error(err instanceof Error ? (err.stack ?? err.message) : err);
+      // Only the message is returned (no stack trace) so failures are diagnosable.
+      return text(`502 Bad Gateway: ${err instanceof Error ? err.message : err}`, 502);
+    }
+  },
+};
